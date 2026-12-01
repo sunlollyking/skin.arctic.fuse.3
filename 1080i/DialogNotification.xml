@@ -4,7 +4,7 @@
     <controls>
 
         <control type="group">
-            <visible>!Player.HasGame</visible>
+            <visible>!Player.HasGame | !String.Contains(Control.GetLabel(400),retroachievements)</visible>
 
             <include content="Furniture_Busy_Main">
                 <param name="minilabel">$INFO[Control.GetLabel(402)]</param>
@@ -36,9 +36,9 @@
             </include>
         </control>
 
-        <!-- Over a game the text needs a panel to read against, and an achievement's badge is square -->
+        <!-- Over a game an achievement's text needs a panel to read against, and its badge is square -->
         <control type="group">
-            <visible>Player.HasGame</visible>
+            <visible>Player.HasGame + String.Contains(Control.GetLabel(400),retroachievements)</visible>
             <right>60</right>
             <top>60</top>
             <width>480</width>
