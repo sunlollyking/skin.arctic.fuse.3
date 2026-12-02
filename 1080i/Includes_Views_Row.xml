@@ -86,7 +86,7 @@
         <include content="View_Row_Include">
             <param name="id">579</param>
             <param name="include">List_Machine_Row</param>
-            <param name="viewtype_label">$LOCALIZE[31902]</param>
+            <param name="viewtype_label">$LOCALIZE[31987]</param>
             <param name="visible">$EXP[Exp_View_579]</param>
         </include>
     </include>
@@ -95,7 +95,7 @@
         <include content="View_Row_Include">
             <param name="id">575</param>
             <param name="include">List_Spine_Row</param>
-            <param name="viewtype_label">$LOCALIZE[31908]</param>
+            <param name="viewtype_label">$LOCALIZE[31993]</param>
             <param name="visible">$EXP[Exp_View_575]</param>
         </include>
     </include>
@@ -251,7 +251,7 @@
                 </include>
                 <pagecontrol>60</pagecontrol>
                 <visible>$EXP[Exp_View_577]</visible>
-                <viewtype label="$LOCALIZE[31909]">wrap</viewtype>
+                <viewtype label="$LOCALIZE[31994]">wrap</viewtype>
                 <onfocus>ClearProperty(TMDbHelper.WidgetContainer)</onfocus>
                 <onfocus>ClearProperty(Background.ShowOverlay,Home)</onfocus>
                 <onfocus>ClearProperty(InfoPanel.FullSwitch,Home)</onfocus>
@@ -362,7 +362,7 @@
                 <onleft>SetFocus(9000)</onleft>
                 <pagecontrol>60</pagecontrol>
                 <visible>$EXP[Exp_View_578]</visible>
-                <viewtype label="$LOCALIZE[31910]">list</viewtype>
+                <viewtype label="$LOCALIZE[31995]">list</viewtype>
                 <onfocus>ClearProperty(TMDbHelper.WidgetContainer)</onfocus>
                 <onfocus>ClearProperty(Background.ShowOverlay,Home)</onfocus>
                 <onfocus>ClearProperty(InfoPanel.FullSwitch,Home)</onfocus>

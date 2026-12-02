@@ -66,7 +66,7 @@
         <include content="View_Wall_Include">
             <param name="id">515</param>
             <param name="include">List_Machine_Row</param>
-            <param name="viewtype_label">$LOCALIZE[31903]</param>
+            <param name="viewtype_label">$LOCALIZE[31988]</param>
             <param name="visible">$EXP[Exp_View_515]</param>
         </include>
     </include>
@@ -86,7 +86,7 @@
         <include content="View_Wall_Include">
             <param name="id">576</param>
             <param name="include">List_Spine_Wall</param>
-            <param name="viewtype_label">$LOCALIZE[31911]</param>
+            <param name="viewtype_label">$LOCALIZE[31996]</param>
             <param name="visible">$EXP[Exp_View_576]</param>
         </include>
     </include>

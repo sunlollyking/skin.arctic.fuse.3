@@ -3186,7 +3186,7 @@
                     <control type="label">
                         <left>30</left>
                         <right>30</right>
-                        <label>$INFO[$PARAM[listitem].Property(gamecount),, $LOCALIZE[31901]]</label>
+                        <label>$INFO[$PARAM[listitem].Property(gamecount),, $LOCALIZE[31986]]</label>
                         <align>center</align>
                         <aligny>center</aligny>
                         <font>font_hint_bold</font>

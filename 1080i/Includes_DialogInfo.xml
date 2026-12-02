@@ -2219,7 +2219,7 @@
                     </include>
                     <include content="Object_InfoCircle">
                         <param name="icon">special://skin/extras/icons/code-branch.png</param>
-                        <param name="role">$LOCALIZE[31906]</param>
+                        <param name="role">$LOCALIZE[31991]</param>
                         <param name="name">$INFO[ListItem.Property(edition)]</param>
                         <visible>!String.IsEmpty(ListItem.Property(edition))</visible>
                     </include>
@@ -2251,7 +2251,7 @@
                     <!-- A game's age as the UK board's classification, whichever board rated it -->
                     <include content="Object_InfoCircle">
                         <param name="icon">$INFO[ListItem.Property(agerating),flags/color/mpaa/UK ,.png]</param>
-                        <param name="role">$LOCALIZE[31905]</param>
+                        <param name="role">$LOCALIZE[31990]</param>
                         <param name="name">$INFO[ListItem.Property(ageratingboard)] $INFO[ListItem.Property(agerating)]</param>
                         <param name="backing_visible">false</param>
                         <param name="colordiffuse">white</param>
@@ -2261,7 +2261,7 @@
                     </include>
                     <include content="Object_InfoCircle">
                         <param name="icon">special://skin/extras/icons/award.png</param>
-                        <param name="role">$LOCALIZE[31905]</param>
+                        <param name="role">$LOCALIZE[31990]</param>
                         <param name="name">$INFO[ListItem.Mpaa]</param>
                         <visible>!String.IsEmpty(ListItem.Mpaa) + !String.IsEqual(ListItem.Property(ageratingboard),BBFC)</visible>
                     </include>
