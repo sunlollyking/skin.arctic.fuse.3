@@ -740,6 +740,18 @@
                 }
             ]
         },
+        "views_icon_style": {
+            "label": "$LOCALIZE[31890]",
+            "control": "button",
+            "group": "views_viewtypes",
+            "description": "$LOCALIZE[31894]",
+            "label2": "$VAR[Label_Setting_GenericStyle]",
+            "onclick": [
+                {
+                    "action": "ActivateWindow(1138)"
+                }
+            ]
+        },
         "views_indicators": {
             "label": "$LOCALIZE[31235]",
             "control": "button",
@@ -860,6 +872,56 @@
                 }
             ]
         },
+        "widgets_play_action": {
+            "label": "$LOCALIZE[31927]",
+            "control": "button",
+            "group": "widgets_widgets",
+            "description": "$LOCALIZE[31930]",
+            "label2": "$VAR[Label_Settings_WidgetPlayAction]",
+            "onclick": [
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.PlayAction,info)",
+                    "condition": "String.IsEmpty(Skin.String(HomeSwitcher.home.PlayAction))"
+                },
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.PlayAction,context)",
+                    "condition": "Skin.String(HomeSwitcher.home.PlayAction,info)"
+                },
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.PlayAction,plot)",
+                    "condition": "Skin.String(HomeSwitcher.home.PlayAction,context)"
+                },
+                {
+                    "action": "Skin.Reset(HomeSwitcher.home.PlayAction)",
+                    "condition": "Skin.String(HomeSwitcher.home.PlayAction,plot)"
+                }
+            ]
+        },
+        "widgets_browse_action": {
+            "label": "$LOCALIZE[31929]",
+            "control": "button",
+            "group": "widgets_widgets",
+            "description": "$LOCALIZE[31931]",
+            "label2": "$VAR[Label_Settings_WidgetBrowseAction]",
+            "onclick": [
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.BrowseAction,info)",
+                    "condition": "String.IsEmpty(Skin.String(HomeSwitcher.home.BrowseAction))"
+                },
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.BrowseAction,context)",
+                    "condition": "Skin.String(HomeSwitcher.home.BrowseAction,info)"
+                },
+                {
+                    "action": "Skin.SetString(HomeSwitcher.home.BrowseAction,plot)",
+                    "condition": "Skin.String(HomeSwitcher.home.BrowseAction,context)"
+                },
+                {
+                    "action": "Skin.Reset(HomeSwitcher.home.BrowseAction)",
+                    "condition": "Skin.String(HomeSwitcher.home.BrowseAction,plot)"
+                }
+            ]
+        },
         "widgets_information_widgets": {
             "label": "$LOCALIZE[31103]",
             "control": "button",
@@ -953,6 +1015,22 @@
             ],
             "tags": [
                 "$LOCALIZE[19033]"
+            ]
+        },
+        "details_ratings_fallback": {
+            "label": "$LOCALIZE[31268]",
+            "control": "radiobutton",
+            "group": "details_ratings",
+            "description": "$LOCALIZE[31905]",
+            "visible": "$EXP[Exp_TMDbHelper_IsData]",
+            "selected": "Skin.HasSetting(Ratings.EnablePreferences)",
+            "onclick": [
+                {
+                    "action": "Skin.ToggleSetting(Ratings.EnablePreferences)"
+                }
+            ],
+            "tags": [
+                "$LOCALIZE[31203]"
             ]
         },
         "details_movie_ratings": {
@@ -1076,43 +1154,29 @@
             "label2": "$VAR[Label_Setting_InfoTags_Style]",
             "onclick": [
                 {
-                    "action": "Skin.ToggleSetting(InfoTags.DisableTags)"
+                    "action": "Skin.SetString(InfoTags.Style,Pill)",
+                    "condition": "String.IsEmpty(Skin.String(InfoTags.Style))"
+                },
+                {
+                    "action": "Skin.SetString(InfoTags.Style,Text)",
+                    "condition": "Skin.String(InfoTags.Style,Pill)"
+                },
+                {
+                    "action": "Skin.Reset(InfoTags.Style)",
+                    "condition": "Skin.String(InfoTags.Style,Text)"
+                },
+                {
+                    "action": "RunScript(script.skinvariables,run_executebuiltin=special://skin/shortcuts/builtins/skinvariables-infoline-budget.json,use_rules=True,layout=All,reserved=None,room=9,enable_item=)"
                 }
             ]
         },
-        "details_star_rating": {
-            "label": "$LOCALIZE[33067]",
-            "control": "radiobutton",
+        "details_infoline": {
+            "label": "$LOCALIZE[31938]",
+            "control": "button",
             "group": "details_information",
-            "description": "$LOCALIZE[31700]",
-            "selected": "!Skin.HasSetting(InfoTags.DisableStarRating)",
             "onclick": [
                 {
-                    "action": "Skin.ToggleSetting(InfoTags.DisableStarRating)"
-                }
-            ]
-        },
-        "details_audio_channels": {
-            "label": "$LOCALIZE[21444]",
-            "control": "radiobutton",
-            "group": "details_information",
-            "description": "$LOCALIZE[31701]",
-            "selected": "Skin.HasSetting(InfoTags.EnableAudioChannels)",
-            "onclick": [
-                {
-                    "action": "Skin.ToggleSetting(InfoTags.EnableAudioChannels)"
-                }
-            ]
-        },
-        "details_hdr_type": {
-            "label": "$LOCALIZE[20474]",
-            "control": "radiobutton",
-            "group": "details_information",
-            "description": "$LOCALIZE[31702]",
-            "selected": "Skin.HasSetting(InfoTags.EnableHDR)",
-            "onclick": [
-                {
-                    "action": "Skin.ToggleSetting(InfoTags.EnableHDR)"
+                    "action": "ActivateWindow(1163)"
                 }
             ]
         },

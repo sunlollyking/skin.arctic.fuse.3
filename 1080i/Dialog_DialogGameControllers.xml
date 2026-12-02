@@ -891,23 +891,23 @@
                 <label>$INFO[ListItem.Label,P]</label>
             </control>
             <include content="GameOSD_PlayerBattery_Bar">
-                <param name="left">88</param>
+                <param name="left">80</param>
                 <param name="threshold">0</param>
             </include>
             <include content="GameOSD_PlayerBattery_Bar">
-                <param name="left">108</param>
+                <param name="left">100</param>
                 <param name="threshold">20</param>
             </include>
             <include content="GameOSD_PlayerBattery_Bar">
-                <param name="left">128</param>
+                <param name="left">120</param>
                 <param name="threshold">40</param>
             </include>
             <include content="GameOSD_PlayerBattery_Bar">
-                <param name="left">148</param>
+                <param name="left">140</param>
                 <param name="threshold">60</param>
             </include>
             <include content="GameOSD_PlayerBattery_Bar">
-                <param name="left">168</param>
+                <param name="left">160</param>
                 <param name="threshold">80</param>
             </include>
         </control>
