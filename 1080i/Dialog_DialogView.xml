@@ -674,6 +674,23 @@
             <visible>Window.IsVisible(videos) | Window.IsVisible(music)</visible>
         </item>
 
+        <!-- Search channels by name: Kodi's filter, in all channels or in the group shown -->
+        <item>
+            <label>Search all channels</label>
+            <icon>special://skin/extras/icons/search.png</icon>
+            <visible>Window.IsVisible(tvchannels)</visible>
+            <onclick>Dialog.Close(1171,true)</onclick>
+            <onclick>ActivateWindow(tvchannels,pvr://channels/tv/*/)</onclick>
+            <onclick>AlarmClock(channelsearch,Action(Filter),00:01,silent)</onclick>
+        </item>
+        <item>
+            <label>Search this group</label>
+            <icon>special://skin/extras/icons/search.png</icon>
+            <visible>Window.IsVisible(tvchannels)</visible>
+            <onclick>Dialog.Close(1171,true)</onclick>
+            <onclick>AlarmClock(channelsearch,Action(Filter),00:00,silent)</onclick>
+        </item>
+
         <!-- Guide -->
         <item>
             <label>$LOCALIZE[19069]</label>
