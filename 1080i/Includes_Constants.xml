@@ -43,10 +43,17 @@
     <constant name="infodialog_poster_h">820</constant>
     <constant name="infodialog_poster_item_w">600</constant>
     <constant name="infodialog_poster_slide">-1200</constant>
-    <constant name="infodialog_artwork_start">1800</constant>
+    <constant name="infodialog_artwork_start">1200</constant>
     <constant name="infodialog_artwork_reverse_slide">1200</constant>
     <constant name="infodialog_artwork_reverse_offset">-2400</constant>
     <constant name="infodialog_artwork_wrap_offset">2400</constant>
+    <constant name="infodialog_gallery_w">1440</constant>
+    <constant name="infodialog_gallery_h">810</constant>
+    <constant name="infodialog_gallery_step">6.46%</constant>
+    <constant name="-infodialog_gallery_step">-6.46%</constant>
+    <constant name="infodialog_gallery_vanish_right">2370</constant>
+    <constant name="infodialog_gallery_vanish_left">-930</constant>
+    <constant name="-infodialog_gallery_dots_flip">-1660</constant>
 
     <!-- View ItemLayouts -->
     <constant name="view_poster_itemlayout_h">350</constant>
@@ -117,8 +124,8 @@
     <!-- Banner Wall: 2 items fill 1800; 3 rows end where the poster wall's 2 rows do (3 x 203.33 + 40 = 650) -->
     <constant name="view_banner_wall_itemlayout_w">900</constant>
     <constant name="view_banner_wall_item_w">860</constant>
-    <constant name="view_banner_wall_itemlayout_h">203.33</constant>
-    <constant name="view_banner_wall_item_h">163.33</constant>
+    <constant name="view_banner_wall_itemlayout_h">203</constant>
+    <constant name="view_banner_wall_item_h">163</constant>
 
     <!-- Expanded Wall: 205 rows offset 20 so the artwork lines up with the other walls; ends the panel before the fourth row's box (290 + 3 x 205 + 20 = 925) -->
     <!-- 2 columns of 910 across the full 1920 panel: the row's own 40 left margin, a -20 right margin and the 20 offset run the boxes 60-950 and 970-1860, 20 apart -->

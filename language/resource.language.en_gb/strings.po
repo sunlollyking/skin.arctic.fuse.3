@@ -2480,12 +2480,7 @@ msgstr ""
 
 #: /1080i/SkinSettings.xml
 msgctxt "#31647"
-msgid "This category contains the settings for viewtypes, indicators, navigation and Live TV."
-msgstr ""
-
-#: /1080i/SkinSettings.xml
-msgctxt "#31648"
-msgid "This category contains the settings for widget behaviour and the information dialog widgets and buttons."
+msgid "This category contains the settings for viewtypes, indicators, navigation, Live TV, widgets and the information dialog widgets and buttons."
 msgstr ""
 
 #: /1080i/SkinSettings.xml
@@ -3492,10 +3487,6 @@ msgctxt "#31880"
 msgid "Adjust"
 msgstr ""
 
-msgctxt "#31881"
-msgid "Select whether the item details are shown as flags with text, as pills with text, or as pills."
-msgstr ""
-
 msgctxt "#31882"
 msgid "Pill"
 msgstr ""
@@ -3581,7 +3572,7 @@ msgstr ""
 
 #: /1080i/Custom_1138_Dialog_IconStyle.xml
 msgctxt "#31900"
-msgid "Corner Arc"
+msgid "Quarter"
 msgstr ""
 
 #: /1080i/Custom_1138_Dialog_IconStyle.xml
@@ -3726,7 +3717,7 @@ msgstr ""
 
 #: /1080i/Dialog_InfoLine.xml
 msgctxt "#31938"
-msgid "Information line"
+msgid "Infoline"
 msgstr ""
 
 #: /1080i/Dialog_InfoLine.xml
@@ -3814,75 +3805,290 @@ msgctxt "#31956"
 msgid "Combined Wall Expanded"
 msgstr ""
 
-#: /1080i/Includes_Info.xml
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31957"
+msgid "Cycle hubs"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31958"
+msgid "When enabled, pressing up on the first widget or down on the last widget moves to the previous or next hub in the side menu."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31959"
+msgid "Select the detail shown above the plot for PVR items: channel, genre, or nothing."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31960"
+msgid "A programme grid with channels down the side."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31961"
+msgid "A programme grid beside programme details."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31962"
+msgid "A programme grid below programme details."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31963"
+msgid "A programme grid below programme details, beside artwork."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31964"
+msgid "A programme grid with channels across the top."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31965"
+msgid "A programme grid with channels across the top, beside programme details."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31966"
+msgid "A list of channels with their now and next programmes."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31967"
+msgid "A channel list beside programme details."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31968"
+msgid "A channel list below programme details."
+msgstr ""
+
+#: /1080i/Dialog_DialogSelect.xml
+msgctxt "#31969"
+msgid "Programmes show as blocks sized to their airtime."
+msgstr ""
+
+#: /1080i/Custom_1138_Dialog_IconStyle.xml
+msgctxt "#31970"
+msgid "Divided"
+msgstr ""
+
+#: /1080i/Custom_1138_Dialog_IconStyle.xml
+msgctxt "#31971"
+msgid "Tilt"
+msgstr ""
+
+#: /1080i/Custom_1138_Dialog_IconStyle.xml
+msgctxt "#31972"
+msgid "Plinth"
+msgstr ""
+
+#: /1080i/Custom_1138_Dialog_IconStyle.xml
+msgctxt "#31973"
+msgid "Plain"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31974"
+msgid "Show a watched indicator on items that have been played."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31975"
+msgid "Show an indicator on recently added items."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31976"
+msgid "Show an indicator on items that are in the library."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31977"
+msgid "Show an indicator on items that are part of a collection."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31978"
+msgid "Show the resume progress of partially watched items."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31979"
+msgid "Show the number of episodes on TV shows and seasons."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31980"
+msgid "Show the number of unwatched episodes instead of the total."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31981"
+msgid "Show an indicator on guide programmes that are available for catch up."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31982"
+msgid "Show an artwork overlay on items in the Trakt watchlist. Requires TMDbHelper."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31983"
+msgid "Show an artwork overlay on items in the Trakt favourites. Requires TMDbHelper."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31984"
+msgid "Show an artwork overlay banner on premiere and finale episodes."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
 msgctxt "#31985"
+msgid "Show an artwork overlay banner on movies with multiple versions."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31986"
+msgid "Wall orientation"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31987"
+msgid "Select whether wall views scroll vertically down the screen or horizontally across it."
+msgstr ""
+
+#: /1080i/Includes_Labels.xml
+msgctxt "#31988"
+msgid "Vertical"
+msgstr ""
+
+#: /1080i/Includes_Labels.xml
+msgctxt "#31989"
+msgid "Horizontal"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31990"
+msgid "Guide artwork"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31991"
+msgid "Use the TV guide programme artwork for the blurred background when an item has no fanart."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31992"
+msgid "Full size panels"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31993"
+msgid "Extend the backing panel of landscape and square views and widgets to the full height of the item, with the labels on the panel below the artwork."
+msgstr ""
+
+#: /1080i/Includes_StartUp.xml
+msgctxt "#31994"
+msgid "Login"
+msgstr ""
+
+#: /1080i/Includes_DialogInfo.xml
+msgctxt "#31995"
+msgid "Sync"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31996"
+msgid "Subline"
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31997"
+msgid "Select the detail shown below the title in detailed text labels for movies: director or genre."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31998"
+msgid "Select the detail shown below the title in detailed text labels for TV shows: episodes or genre."
+msgstr ""
+
+#: /shortcuts/skinvariables-skinsettings.json
+msgctxt "#31999"
+msgid "Select the detail shown below the title in detailed text labels for seasons: episodes or genre."
+msgstr ""
+
+#: /1080i/Includes_Info.xml
+msgctxt "#31312"
 msgid " players"
 msgstr ""
 
 #: /1080i/Includes_Layouts.xml
-msgctxt "#31986"
+msgctxt "#31313"
 msgid " games"
 msgstr ""
 
 #: /1080i/Includes_Views_Row.xml
-msgctxt "#31987"
+msgctxt "#31314"
 msgid "Machine row"
 msgstr ""
 
 #: /1080i/Includes_Views_Wall.xml
-msgctxt "#31988"
+msgctxt "#31315"
 msgid "Machine wall"
 msgstr ""
 
 #: /1080i/Includes_Info.xml
-msgctxt "#31989"
+msgctxt "#31316"
 msgid "achievements"
 msgstr ""
 
 #: /1080i/Includes_DialogInfo.xml
-msgctxt "#31990"
+msgctxt "#31317"
 msgid "Age rating"
 msgstr ""
 
 #: /1080i/Includes_DialogInfo.xml
-msgctxt "#31991"
+msgctxt "#31318"
 msgid "Edition"
 msgstr ""
 
 #: /1080i/Includes_Info.xml
-msgctxt "#31992"
+msgctxt "#31319"
 msgid " player"
 msgstr ""
 
 #: /1080i/Includes_Views_Row.xml
-msgctxt "#31993"
+msgctxt "#31546"
 msgid "Spines"
 msgstr ""
 
 #: /1080i/Includes_Views_Row.xml
-msgctxt "#31994"
+msgctxt "#31547"
 msgid "Showcase"
 msgstr ""
 
 #: /1080i/Includes_Views_Row.xml
-msgctxt "#31995"
+msgctxt "#31548"
 msgid "Cabinet"
 msgstr ""
 
 #: /1080i/Includes_Views_Wall.xml
-msgctxt "#31996"
+msgctxt "#31549"
 msgid "Bookcase"
 msgstr ""
 
-msgctxt "#31997"
+msgctxt "#31550"
 msgid "Challenge active"
 msgstr ""
 
-msgctxt "#31998"
+msgctxt "#31551"
 msgid "Achievement progress"
 msgstr ""
 
-msgctxt "#31999"
+msgctxt "#31552"
 msgid "Leaderboard"
 msgstr ""
 
